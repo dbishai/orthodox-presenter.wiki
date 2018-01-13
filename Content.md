@@ -3,11 +3,11 @@
 ## Content
 Content needed is classified into one of three categories.   
                                                                              
-📕 **High Priority** - Items that need to be written before anything else and are part of the core of Orthodox Presenter (Liturgical content, Midnight Praises content etc...).    
+📕 **High Priority** - Items that need to be written before anything else and are part of the core of Orthodox Presenter (Liturgical content, Midnight Praises content, and certain hymns).    
      
 📙 **Medium Priority** - Items that have been written in English and Coptic but are missing the Arabic counterparts (various hymns and prayers).
                                                                                                
-📗 **Low Priority** - Supplemental items that enhance the content of Orthodox Presenter but are not essential to its overall function. (Examples include comments, the addition of saint doxologies, inaudible prayers etc...).  
+📗 **Low Priority** - Supplemental items that enhance the content of Orthodox Presenter but are not essential to its overall function. (Document comments, the addition of saint doxologies and inaudible prayers).  
 
 ### Saints - 📗
 | Saints   |      Verses of Cymbals|  Doxologies
