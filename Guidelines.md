@@ -29,8 +29,6 @@ We will however go over some brief areas for clarification.
 
 All documents need to have a title. The title within the json file is the one that gets displayed in Orthodox Presenter. (It is different than the title of the json file itself).
 
-![](https://github.com/AbanoubG/orthodox-presenter/blob/content-1/images/image1.png)
-
 **User roles**
 
 This is where content is added. First, the user is defined. Then the text for each language is written. Writing text on multiple lines will display it as such in Orthodox Presenter
