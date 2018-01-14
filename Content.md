@@ -1,4 +1,4 @@
-> This section includes information on what content is currently included in Orthodox Presenter as well as what still needs to be written.
+> This section includes information on what content is currently included in Orthodox Presenter.
 
 ## Content
 Content needed is classified into one of three categories.   
