@@ -35,9 +35,6 @@ All documents need to have a title. The title within the json file is the one th
 
 This is where content is added. First, the user is defined. Then the text for each language is written. Writing text on multiple lines will display it as such in Orthodox Presenter
 
-![](https://github.com/AbanoubG/orthodox-presenter/blob/content-1/images/image3.png)
-
-![](https://github.com/AbanoubG/orthodox-presenter/blob/content-1/images/image2.png)
 
 
 
