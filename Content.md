@@ -1,7 +1,7 @@
 > This section includes information on what content is currently included in Orthodox Presenter.
 
 ## Content
-Content needed is classified into one of three categories.   
+Content is classified into one of three categories.   
                                                                              
 📕 **High Priority** - Items that need to be written before anything else and are part of the core of Orthodox Presenter (Liturgical content, Midnight Praises content, and certain hymns).    
      
