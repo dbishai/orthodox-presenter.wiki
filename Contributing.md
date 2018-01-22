@@ -1,7 +1,7 @@
 > This section contains information on how to submit content for Orthodox Presenter. All content is reviewed before it is approved. Please make certain that all the guidelines are closely followed to ensure that submitted content is approved in a timely manner.
 
 ## Format
-All Orthodox Presenter content whether saint doxologies, hymns, lectionary readings, and any other content is to be written in **JSON**. A text editor such as [Atom](https://atom.io/) can be used to to write and save these JSON files.
+All Orthodox Presenter content whether saint doxologies, hymns, lectionary readings, and any other content is to be written in **JSON**. A text editor such as [Atom](https://atom.io/) or [VS Code](https://code.visualstudio.com/) can be used to write and save these JSON files.
 
 **Titling the .json file**
 
@@ -24,6 +24,7 @@ When writing content in Coptic, please use the CS New St. Athansius font which c
 The easiest way to see how the documents are formatted is to look at [approved documentation and emulate after that](https://github.com/dbishai/orthodox-presenter/tree/dev/docs/prayers).
 
 We will however go over some brief areas for clarification.
+**We are currently moving from ASCII to Unicode
 
 **The title**
 
