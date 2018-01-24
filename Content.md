@@ -41,7 +41,7 @@ Content is classified into one of three categories.
 | [Standard Watos Aspasmos - O Lord God](https://tasbeha.org/hymn_library/view/330)  | 🔸 | 
 | [A Second Standard Watos Aspasmos - Let us praise](https://tasbeha.org/hymn_library/view/335)  | 🔹 | 
 | [A Third Standard Watos Aspasmos - Mary the beautiful dove](https://tasbeha.org/hymn_library/view/336)  | 🔹 |
-| [May there holy blessing]()  | 🔻 | 
+| [May their holy blessing]()  | 🔻 | 
 | [As it was]()  | 🔻 |
 |**Distribution of the Holy Mysteries** |        |
 | [Psalm 150 - Annual (Standard)](https://tasbeha.org/hymn_library/view/228)  | 🔻 |
@@ -51,7 +51,7 @@ Content is classified into one of three categories.
 | [Listen o Christ's congregation - Melody](https://tasbeha.org/hymn_library/view/2057)  | 🔹 |
 | [Night of the Last Supper - Melody](https://tasbeha.org/hymn_library/view/411)  | 🔹 |
 | [O Lord have mercy on Your creation - Melody](https://tasbeha.org/hymn_library/view/1385)  | 🔹 |
-
+***
 ### Litanies
 |Vespers & Matins |        |  
 |----------|:-------------:|
@@ -59,12 +59,7 @@ Content is classified into one of three categories.
 |**Liturgy of the Faithful** |        | 
 | Three Great Litanies  |    🔻   |
 | Seven Short Litanies  |    🔻   |
- 
-
-
-
-
-
+***
 ### Prayers
 
 |Vespers & Matins |        |  
