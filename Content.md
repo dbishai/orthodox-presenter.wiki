@@ -74,6 +74,16 @@ Content is classified into one of three categories.
 | O You who are longsuffering  |    🔹   |
 |**Liturgy of the Faithful** |
 | Prayer of the Veil  |    🔹   |
+| You shall sprinkle  |    🔹   |
+| The Epiclesis  |    🔹   |
+| Remember also, O Lord |    🔹   |
+| The Prayer after "Our Father" addressed to the Father | 🔹 | 
+| The Prayer of Submission addressed to the Father | 🔹 | 
+| The Prayer of Absolution addressed to the Father | 🔹 |
+| Prayers before the Distribution of the Holy Mysteries | 🔹 | 
+|**Distribution of the Holy Mysteries** |        |
+| A Prayer of Thanksgiving |    🔹   |
+| A Prayer of the Laying-on of the hands |    🔹   |
 
 
 
