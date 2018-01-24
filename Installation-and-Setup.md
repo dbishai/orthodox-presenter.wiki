@@ -1,4 +1,4 @@
-> This section will go over how to install Orthodox Presenter on your own machine as well as how to set up the staging environment with GitHub. Note that these instructions are meant for those who are unfamiliar with github and node.js and other systems. If you know how to use these systems, you may skip this section or refer back to it for troubleshooting.
+> This section will go over how to install Orthodox Presenter on your own machine as well as how to set up the staging environment with GitHub. Note that these instructions are meant for those who are unfamiliar with github and node.js. If you know how to use these items, you may skip this section or refer back to it for troubleshooting.
 
 # Before you begin
 Listed below, you will find all of the necessary programs you are going to need to run Orthodox Presenter locally on your machine as well as the software needed to run git commands.
