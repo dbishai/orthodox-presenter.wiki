@@ -44,7 +44,7 @@
 | [Listen o Christ's congregation - Melody](https://tasbeha.org/hymn_library/view/2057)  | 🔹 |
 | [Night of the Last Supper - Melody](https://tasbeha.org/hymn_library/view/411)  | 🔹 |
 | [O Lord have mercy on Your creation - Melody](https://tasbeha.org/hymn_library/view/1385)  | 🔹 |
-***
+
 ### Litanies
 |Vespers & Matins |        |  
 |----------|:-------------:|
@@ -52,7 +52,7 @@
 |**Liturgy of the Faithful** |        | 
 | Three Great Litanies  |    🔻   |
 | Seven Short Litanies  |    🔻   |
-***
+
 ### Prayers
 
 |Vespers & Matins |        |  
