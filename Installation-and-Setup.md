@@ -1,13 +1,13 @@
-> This section will go over how to install Orthodox Presenter on your own machine as well as how to set up the staging environment with GitHub. Note that these instructions are meant for those who are unfamiliar with  github and node.js. If you know how to use these systems, you may skip this section or refer back to it for troubleshooting.
+> This section will go over how to install Orthodox Presenter on your own machine as well as how to set up the staging environment with GitHub. Note that these instructions are meant for those who are unfamiliar with github and node.js and other systems. If you know how to use these systems, you may skip this section or refer back to it for troubleshooting.
 
-# What you are going to need
+# Before you begin
 Listed below, you will find all of the necessary programs you are going to need to run Orthodox Presenter locally on your machine as well as the software needed to run git commands.
 
-* [Git](https://git-scm.com/downloads) is the version control system that GitHub utilizes. By installing this for your appropriate system, you will then be able to run git commands in Command Prompt (Windows) or Terminal (macOS & Linux, set up your staging area, as well as initiate Pull Requests to the Orthodox Presenter repo
+* [Git](https://git-scm.com/downloads) is the version control system that GitHub utilizes. By installing this for your appropriate system, you will be able to run git commands in Command Prompt (Windows) or Terminal (macOS & Linux, set up your staging area, as well as initiate Pull Requests to the Orthodox Presenter repo.
 
-* [Node.js](https://nodejs.org/en/download/) and the [local-web-server ](https://www.npmjs.com/package/local-web-server) package is how you can test your local copy of Orthodox Presenter. Installing it will allow you to run node.js commands in Command Prompt (Windows) or Terminal (macOS & Linux.
+* [Node.js](https://nodejs.org/en/download/) and the [local-web-server ](https://www.npmjs.com/package/local-web-server) package is how you can test your local copy of Orthodox Presenter. Installing it will allow you to run node.js commands in Command Prompt (Windows) or Terminal (macOS & Linux).
 
-* [VSCode](https://vscode.com)
+* [VSCode](https://vscode.com) is a code text editor.
 
 ## Setting up Orthodox Presenter and Github
 After you have installed all of the above items, you are going to need to fork the original repo. This can be done simply by clicking the fork button located on the top of the screen.
