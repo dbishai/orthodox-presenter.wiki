@@ -54,7 +54,7 @@ From there, run the command `npm start`. Then open another instance of Command P
 ## Troubleshooting
 **Error**: `Watchify is not recognized as an internal or external command`
 
-**Solution**
+**Solution**:
 Make sure the watchify package is installed `npm install -g watchify`
 
 
