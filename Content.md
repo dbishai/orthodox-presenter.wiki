@@ -1,15 +1,17 @@
 > This section includes information on what content is currently missing in Orthodox Presenter.
 
-## Content
-Content is classified into one of three categories.   
+# Content Classification
                                                                              
-🔻  **High Priority** - Items that are part of the core of Orthodox Presenter (Liturgical content, Midnight Praises content and certain hymns).    
+🔻  **High Priority** - Items that are part of the core of Orthodox Presenter (Liturgical content, Book of Hours, Midnight Praises, certain hymns and prayers).    
      
-🔸  **Medium Priority** - Essential hymns and prayers that are not considered high priority.
+🔸  **Medium Priority** - Essential hymns and prayers that are not considered high priority. (Rejoice O Mary, the Prayer of the Absolution to the Son)
                                                                                                
 🔹  **Low Priority** - Supplemental items that enhance the content of Orthodox Presenter but are not essential to its overall function. (Document comments, the addition of saint doxologies, certain hymns, and inaudible prayers).
 
-🅰️ **Language Priority** Items that have been written in Coptic and English but are missing the Arabic portions. Items denoted with this symbol can refer to specific documents or entire sections of documents. (View in Orthodox Presenter for a more accurate representation of needed content) 
+🅰️ **Missing Language** - Items that are missing language counterparts. Items denoted with this symbol can refer to specific documents or entire sections of documents.
+(View in Orthodox Presenter for a more apparent and specific representation of missing language content) 
+
+***
 
 # LITURGIES
 
@@ -18,14 +20,14 @@ Content is classified into one of three categories.
 ### Hymns
 | Divine Liturgy according to St. Basil   |        | 
 |----------|:-------------:|
-|**Liturgy of the Word** |  🅰️ (Referring to entire section)     | 
+|**Liturgy of the Word** 🅰️ | | 
 | [Great Response to the Pauline Epistle](https://tasbeha.org/hymn_library/view/318) |  🔹 |
 | [Alternate Response to the Pauline Epistle](https://tasbeha.org/hymn_library/view/1346)  |   🔹  |
 | [Hymn of the Virtues](https://tasbeha.org/hymn_library/view/1350)  |   🔹  |
 | [To Makario](https://tasbeha.org/hymn_library/view/1347)  |   🔹  |
 | [Response to the Catholic Epistle](https://tasbeha.org/hymn_library/view/435) |  🔹 |
 | [Alternate Praxis Response](https://tasbeha.org/hymn_library/view/321)  |   🔹  |
-|**Liturgy of the Faithful** |  🅰️ (Referring to entire section)      |
+|**Liturgy of the Faithful** 🅰️ ||
 | [Standard Adam Aspasmos - Rejoice O Mary](https://tasbeha.org/hymn_library/view/176)  | 🔸 | 
 | [A Second Standard Adam Aspasmos - Greet, with a holy kiss](https://tasbeha.org/hymn_library/view/2565)  | 🔹 | 
 | [A Third Standard Adam Aspasmos - Christ our Savior](https://tasbeha.org/hymn_library/view/328)  | 🔹 | 
@@ -87,8 +89,8 @@ Content is classified into one of three categories.
 | A Prayer of Thanksgiving |    🔹   |
 | A Prayer of the Laying-on of the hands |    🔹   |
 ***
-# BOOK OF HOURS
-|Hour |    🅰️ (Referring to entire section)    |  
+# BOOK OF HOURS - 🅰️
+|Content |   |  
 |----------|:-------------:|
 | 12TH | 🔻 | 
 | VEIL  | 🔻 | 
