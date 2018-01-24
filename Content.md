@@ -15,7 +15,7 @@
 
 # LITURGIES - 🅰️
 
-## ST.BASIL - ANNUAL (STANDARD)
+## ST. BASIL - ANNUAL (STANDARD)
 
 ### Hymns
 | Divine Liturgy according to St. Basil   |        | 
