@@ -27,56 +27,54 @@ Content is classified into one of three categories.
 ### Hymns
 | Divine Liturgy according to St. Basil   |        | 
 |----------|:-------------:|
+|**Liturgy of the Word** |        | 
 | [Great Response to the Pauline Epistle](https://tasbeha.org/hymn_library/view/318) |  🔹 |
 | [Alternate Response to the Pauline Epistle](https://tasbeha.org/hymn_library/view/1346)  |   🔹  |
 | [Hymn of the Virtues](https://tasbeha.org/hymn_library/view/1350)  |   🔹  |
 | [To Makario](https://tasbeha.org/hymn_library/view/1347)  |   🔹  |
 | [Response to the Catholic Epistle](https://tasbeha.org/hymn_library/view/435) |  🔹 |
 | [Alternate Praxis Response](https://tasbeha.org/hymn_library/view/321)  |   🔹  |
+|**Liturgy of the Faithful** |        |
 | [Standard Adam Aspasmos - Rejoice O Mary](https://tasbeha.org/hymn_library/view/176)  | 🔸 | 
 | [A Second Standard Adam Aspasmos - Greet, with a holy kiss](https://tasbeha.org/hymn_library/view/2565)  | 🔹 | 
 | [A Third Standard Adam Aspasmos - Christ our Savior](https://tasbeha.org/hymn_library/view/328)  | 🔹 | 
 | [Standard Watos Aspasmos - O Lord God](https://tasbeha.org/hymn_library/view/330)  | 🔸 | 
 | [A Second Standard Watos Aspasmos - Let us praise](https://tasbeha.org/hymn_library/view/335)  | 🔹 | 
 | [A Third Standard Watos Aspasmos - Mary the beautiful dove](https://tasbeha.org/hymn_library/view/336)  | 🔹 |
+|**Distribution of the Holy Mysteries** |        |
+| [Psalm 150 - Annual (Standard)](https://tasbeha.org/hymn_library/view/228)  | 🔻 |
+| [Ekesmarout - Blessed are You](https://tasbeha.org/hymn_library/view/343)  | 🔻 |
+| [The Bread of Life - Pi-oik](https://tasbeha.org/hymn_library/view/378)  | 🔻 |
+| [Our Father - Melody](https://tasbeha.org/hymn_library/view/2058)  | 🔹 |
+| [Listen o Christ's congregation - Melody](https://tasbeha.org/hymn_library/view/2057)  | 🔹 |
+| [Night of the Last Supper - Melody](https://tasbeha.org/hymn_library/view/411)  | 🔹 |
+| [O Lord have mercy on Your creation - Melody](https://tasbeha.org/hymn_library/view/1385)  | 🔹 |
 
-
-### Hymns
-
-
-### Litanies
-|Vespers & Matins |        |  
-|----------|:-------------:|
-|Litany of the Departed  | ✔️  | 
-|Litany of the Sick |✔️
-|Litany of the Travelers |✔️
-| Litany of the Oblations  | ✔️
-| Litany of the Gospel  | ✔️
-| Another Litany of the Gospel  | ✔️
-| Litany of Peace  | ✔️
-| Litany of the Fathers  | ✔️
-| Litany of the Place| ✔️
-
-
-### Prayers*
-*Some of the prayers listed below are prayed inaudibly by the priest
+### Prayers
 
 |Vespers & Matins |        |  
 |----------|:-------------:|
-|Thanksgiving Prayer |   ✔️    |
-|Graciously Accord, O Lord   | ✔️ 
-|The Gloria |✔️
-|Trisagion   | ✔️ 
-| Introduction to the Orthodox Creed    | ✔️ |
-| The Orthodox Creed  | ✔️
-| Prayer of "O God, have mercy upon us"  | ✔️
-| Prayer of Incense to the Son  |       |
-| Procession of Incense during the Doxologies   |  | 
-| Bow down before the Gospel  |  | 
-| Silent Gospel Conclusion  |  | 
-| The Prayer after "Our Father" |  | 
-| The Prayer of Submission to the Son  |  | 
-| The Prayer of Absolution to the Son  |  | 
-| The Short Blessing  |  | 
+| Prayer of Incense to the Son  |    🔹   |
+| Procession of Incense during the Doxologies   |  🔹| 
+| Healing to the Sick   |  🔹|
+| Bow down before the Gospel  | 🔹 | 
+| Silent Gospel Conclusion  | 🔹 | 
+| The Prayer after "Our Father" | 🔹 | 
+| The Prayer of Submission to the Son  | 🔹 | 
+| The Prayer of Absolution to the Son  | 🔸 |
+|**Offering of the Lamb** |        |   
+| The prayer of Preparation   |  🔹|
+| The prayer after Preparation  | 🔹 | 
+| Prayer of the Prothesis of the Bread and Wine  | 🔹 | 
+|**Liturgy of the Word** |
+| Prayer of Incense for the Pauline Epistle  |    🔹   |
+| O Lord of Knowledge  |    🔹   |
+| Inaudible Prayer for the Catholic Epistle  |    🔹   |
+| Inaudible Prayer for the Praxis  |    🔹   |
+| O You who are longsuffering  |    🔹   |
+|**Liturgy of the Faithful** |
+| Prayer of the Veil  |    🔹   |
+
+
 
 
