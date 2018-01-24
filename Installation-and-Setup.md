@@ -7,7 +7,7 @@ Listed below, you will find all of the necessary programs you are going to need 
 
 * [Node.js](https://nodejs.org/en/download/) and the [local-web-server ](https://www.npmjs.com/package/local-web-server) package is how you can test your local copy of Orthodox Presenter. Installing it will allow you to run node.js commands in Command Prompt (Windows) or Terminal (macOS & Linux).
 
-* [VSCode](https://vscode.com) is a code text editor.
+* [VSCode](https://code.visualstudio.com/) is a code text editor.
 
 ## Setting up Orthodox Presenter and Github
 After you have installed all of the above items, you are going to need to fork the original repo. This can be done simply by clicking the fork button located on the top of the screen.
