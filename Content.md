@@ -27,14 +27,14 @@ Content is classified into one of three categories.
 ### Hymns
 | Divine Liturgy according to St. Basil   |        | 
 |----------|:-------------:|
-|**Liturgy of the Word** |        | 
+|**Liturgy of the Word** |       | 
 | [Great Response to the Pauline Epistle](https://tasbeha.org/hymn_library/view/318) |  🔹 |
 | [Alternate Response to the Pauline Epistle](https://tasbeha.org/hymn_library/view/1346)  |   🔹  |
 | [Hymn of the Virtues](https://tasbeha.org/hymn_library/view/1350)  |   🔹  |
 | [To Makario](https://tasbeha.org/hymn_library/view/1347)  |   🔹  |
 | [Response to the Catholic Epistle](https://tasbeha.org/hymn_library/view/435) |  🔹 |
 | [Alternate Praxis Response](https://tasbeha.org/hymn_library/view/321)  |   🔹  |
-|**Liturgy of the Faithful** |        |
+|**Liturgy of the Faithful** |       |
 | [Standard Adam Aspasmos - Rejoice O Mary](https://tasbeha.org/hymn_library/view/176)  | 🔸 | 
 | [A Second Standard Adam Aspasmos - Greet, with a holy kiss](https://tasbeha.org/hymn_library/view/2565)  | 🔹 | 
 | [A Third Standard Adam Aspasmos - Christ our Savior](https://tasbeha.org/hymn_library/view/328)  | 🔹 | 
