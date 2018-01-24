@@ -3,11 +3,11 @@
 ## Content
 Content is classified into one of three categories.   
                                                                              
-🔻  **High Priority** - Items that need to be written before anything else and are part of the core of Orthodox Presenter (Liturgical content, Midnight Praises content and certain hymns).    
+🔻  **High Priority** - Items that are part of the core of Orthodox Presenter (Liturgical content, Midnight Praises content and certain hymns).    
      
-🔸  **Medium Priority** - Items that have been written in English and Coptic but are missing the Arabic counterparts (various hymns and prayers) as well as select hymns and prayers
+🔸  **Medium Priority** - Items that have been written in English and Coptic but are missing the Arabic counterparts (various hymns and prayers) as well as select hymns and prayers.
                                                                                                
-🔹  **Low Priority** - Supplemental items that enhance the content of Orthodox Presenter but are not essential to its overall function. (Document comments, the addition of saint doxologies and certains hymns and inaudible prayers).  
+🔹  **Low Priority** - Supplemental items that enhance the content of Orthodox Presenter but are not essential to its overall function. (Document comments, the addition of saint doxologies, certain hymns and inaudible prayers).  
 
 ### Saints - 🔹
 | Saints   |      Verses of Cymbals|  Doxologies
@@ -50,6 +50,19 @@ Content is classified into one of three categories.
 | [Night of the Last Supper - Melody](https://tasbeha.org/hymn_library/view/411)  | 🔹 |
 | [O Lord have mercy on Your creation - Melody](https://tasbeha.org/hymn_library/view/1385)  | 🔹 |
 
+### Litanies
+|Vespers & Matins |        |  
+|----------|:-------------:|
+| Litany of the Departed Patriarch / Metropolitan / Bishop  |       |
+|**Liturgy of the Faithful** |        | 
+| Three Great Litanies  |    🔻   |
+| Seven Short Litanies  |    🔻   |
+ 
+
+
+
+
+
 ### Prayers
 
 |Vespers & Matins |        |  
@@ -77,6 +90,7 @@ Content is classified into one of three categories.
 | You shall sprinkle  |    🔹   |
 | The Epiclesis  |    🔹   |
 | Remember also, O Lord |    🔹   |
+| Standard Basilian Fraction |    🔻   |
 | The Prayer after "Our Father" addressed to the Father | 🔹 | 
 | The Prayer of Submission addressed to the Father | 🔹 | 
 | The Prayer of Absolution addressed to the Father | 🔹 |
