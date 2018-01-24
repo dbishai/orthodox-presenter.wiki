@@ -2,11 +2,11 @@
 
 # Content Classification
                                                                              
-🔻  **High Priority** - Items that are part of the core of Orthodox Presenter (Liturgical content, Book of Hours, Midnight Praises, certain hymns and prayers).    
+🔻  **High Priority** - Items that are part of the core of Orthodox Presenter. (Liturgical content, Book of Hours, Midnight Praises, certain hymns and prayers)
      
 🔸  **Medium Priority** - Essential hymns and prayers that are not considered high priority. (Rejoice O Mary, the Prayer of the Absolution to the Son)
                                                                                                
-🔹  **Low Priority** - Supplemental items that enhance the content of Orthodox Presenter but are not essential to its overall function. (Document comments, the addition of saint doxologies, certain hymns, and inaudible prayers).
+🔹  **Low Priority** - Supplemental items that enhance the content of Orthodox Presenter but are not essential to its overall function. (Document comments, the addition of saint doxologies, certain hymns, and inaudible prayers)
 
 🅰️ **Missing Language** - Items that are missing language counterparts. Items denoted with this symbol can refer to specific documents or entire sections of documents.
 (View in Orthodox Presenter for a more apparent and specific representation of missing language content) 
