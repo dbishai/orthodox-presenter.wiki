@@ -100,7 +100,7 @@
 |SELECTED PRAYERS (GUIDANCE) |    🔻   |  
 |SELECTED PRAYERS (ABSOLUTION OF THE PRIESTS) |    🔻   | 
 ***
-### Saints - 🔹
+### SAINTS - 🔹
 | Saints   |      Verses of Cymbals|  Doxologies
 |----------|:-------------:|:-------------:|
 | St. Mary the Theotokos |  ✔️ | ✔️
