@@ -11,4 +11,4 @@ List of upcoming features
 | Readings | Add annual readings include Gospel & Psalm, Pauline, Catholic, and Acts | High | Planning |
 | Transition to ES6 | Migrate ES5 code to idiomatic ES6 | High | Future |
 | Table of Contents | Allow user to jump to entries in TOC | Medium | Planning |
-| Convert Coptic ASCII to Unicode | Documents will have Coptic Unicode characters instead of ASCII | Medium |WIP |
+| Convert Coptic ASCII to Unicode | Documents will have Coptic Unicode characters instead of ASCII | Medium |Complete |
