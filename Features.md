@@ -6,7 +6,7 @@ List of upcoming features
 | Presentation Mode | full screen, slide based layout that transitions on click  | High | Planning |
 | Different User Colors | "Priest", "Deacon", etc... should have different colors  | Low | Complete |
 | Antiphonal Colors | Alternating verses in certain praises should be colored differently | Medium | Planning |
-|  Menu i18n | support different languages in main menu | Medium | Future |
+|  Menu i18n | Support different languages in main menu | Medium | Future |
 | Selectable Content | Display verses for Saint in Doxology, Hymn of Intercession, etc... based on user selection | High | Future |
 | Readings | Add annual readings include Gospel & Psalm, Pauline, Catholic, and Acts | High | Planning |
 | Transition to ES6 | Migrate ES5 code to idiomatic ES6 | High | Future |
