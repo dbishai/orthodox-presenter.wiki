@@ -19,12 +19,6 @@ Orthodox Presenter strives to keep all documents uniform. Therefore we have put 
 
 **The Coptic Font**
 
-When writing content in Coptic, please use the CS New St. Athansius font which can be found and downloaded [here](https://github.com/dbishai/orthodox-presenter/blob/master/fonts/CS-New-Athanasius.ttf). We will only add documents that use this particular coptic font.
-
-The easiest way to see how the documents are formatted is to look at [approved documentation and emulate after that](https://github.com/dbishai/orthodox-presenter/tree/dev/docs/prayers).
-
-We will however go over some brief areas for clarification.
-**We are currently moving from ASCII to Unicode
 
 **The title**
 
