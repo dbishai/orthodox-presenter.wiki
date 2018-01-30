@@ -51,7 +51,7 @@
 | Litany of the Departed Patriarch / Metropolitan / Bishop  |       |
 |**Liturgy of the Faithful** |        | 
 | Three Great Litanies  |    🔻   |
-| Seven Short Litanies  |    🔻   |
+| ~Seven Short Litanies~  |  🅰️  🔻    |
 
 ### Prayers
 
