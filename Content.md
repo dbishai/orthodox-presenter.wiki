@@ -92,12 +92,12 @@
 # BOOK OF HOURS - 🅰️
 |Content |   |  
 |----------|:-------------:|
-| 12TH | 🔻 | 
+| ~12TH~ | 🔻 | 
 | VEIL  | 🔻 | 
 | MIDNIGHT  | 🔻 |
-|SELECTED PRAYERS (CONFESSION) |   🔻    |   
+|~SELECTED PRAYERS (CONFESSION)~ |   🔻    |   
 |SELECTED PRAYERS (COMMUNION) |   🔻    |  
-|SELECTED PRAYERS (GUIDANCE) |    🔻   |  
+|~SELECTED PRAYERS (GUIDANCE)~ |    🔻   |  
 |SELECTED PRAYERS (ABSOLUTION OF THE PRIESTS) |    🔻   | 
 ***
 # SAINTS - 🔹
