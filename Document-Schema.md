@@ -9,6 +9,9 @@ The documents used by Orthodox Presenter are written in JSON and are designed to
 | user | User in ***items*** responsible for response | **Object** | `"user": {"eng": "People"}` |
 | text | Response in ***items*** | **Object** | `"text": { "eng": ["Saved. Amen. And with your spirit."] }` |
 
+
+
+
 Full example:
 
 #### saved_amen.json
