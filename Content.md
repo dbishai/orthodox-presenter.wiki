@@ -34,8 +34,8 @@
 | [Standard Watos Aspasmos - O Lord God](https://tasbeha.org/hymn_library/view/330)  | 🔸 | 
 | [A Second Standard Watos Aspasmos - Let us praise](https://tasbeha.org/hymn_library/view/335)  | 🔹 | 
 | [A Third Standard Watos Aspasmos - Mary the beautiful dove](https://tasbeha.org/hymn_library/view/336)  | 🔹 |
-| [May their holy blessing]()  | 🔻 | 
-| [As it was]()  | 🔻 |
+| [~May their holy blessing~]()  | 🔻 | 
+| [~As it was~]()  | 🔻 |
 |**Distribution of the Holy Mysteries** |        |
 | [Psalm 150 - Annual (Standard)](https://tasbeha.org/hymn_library/view/228)  | 🔻 |
 | [Ekesmarout - Blessed are You](https://tasbeha.org/hymn_library/view/343)  | 🔻 |
@@ -75,12 +75,12 @@
 | Inaudible Prayer for the Catholic Epistle  |    🔹   |
 | Inaudible Prayer for the Praxis  |    🔹   |
 | O You who are longsuffering  |    🔹   |
-|**Liturgy of the Faithful** |
+|**Liturgy of the Faithful** - 🅰️|
 | Prayer of the Veil  |    🔹   |
 | You shall sprinkle  |    🔹   |
 | The Epiclesis  |    🔸   |
 | Remember also, O Lord |    🔹   |
-| Standard Basilian Fraction |    🔻   |
+| ~Standard Basilian Fraction~ |    🔻   |
 | The Prayer after "Our Father" addressed to the Father | 🔹 | 
 | The Prayer of Submission addressed to the Father | 🔹 | 
 | The Prayer of Absolution addressed to the Father | 🔹 |
@@ -93,7 +93,7 @@
 |Content |   |  
 |----------|:-------------:|
 | ~12TH~ | 🔻 | 
-| VEIL  | 🔻 | 
+| ~VEIL~  | 🔻 | 
 | MIDNIGHT  | 🔻 |
 |~SELECTED PRAYERS (CONFESSION)~ |   🔻    |   
 |SELECTED PRAYERS (COMMUNION) |   🔻    |  
