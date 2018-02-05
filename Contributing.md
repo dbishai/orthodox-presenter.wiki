@@ -67,5 +67,3 @@ This is where content is added. First, the user is defined. Then the text for ea
 
 
 
-
-
