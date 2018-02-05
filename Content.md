@@ -1,5 +1,3 @@
-> This section includes information on what content is currently missing in Orthodox Presenter.
-
 # Content Classification
                                                                              
 🔻  **High Priority** - Items that are part of the core of Orthodox Presenter. (Liturgical content, Book of Hours, Midnight Praises, certain hymns and prayers)
