@@ -6,18 +6,28 @@ Orthodox Presenter prides itself on being and remaining Open Source. We want to 
 need contributors to follow so that we can have a chance of keeping on
 top of things and ensuring that things remain organized.
 
-## Format
-All Orthodox Presenter content whether saint doxologies, hymns, lectionary readings, and any other content is to be written in **JSON**. A text editor such as [Atom](https://atom.io/) or [VS Code](https://code.visualstudio.com/) can be used to write and save these JSON files.
+## What should I know before I get started?
+**Orthodox Presenter and JSON**
 
-**Titling the .json file**
+Orthodox Presenter is intentionally very reusable. All of the content written is in JSON and each file is organized in a specific manner. To get a sense of how documents are organized, you can go to [docs](https://github.com/dbishai/orthodox-presenter/tree/dev/docs) and take a look at how the documents are arranged. 
 
-The title of the document should be descriptive enough for us to know what the written document pertains but concise enough, not containing too many characters. It should follow the format `typeofcontent_saint` or `litany_nameoflitany`
+Here is a list of some of the directories where documents should be placed:
+* [/docs/hymns](https://github.com/dbishai/orthodox-presenter/tree/dev/docs/hymns) - The directory that contains items that are hymns (e.g. Hymn of Blessing, O King of Peace, Aspasmos) as well as doxologies.
+* [/docs/prayers](https://github.com/dbishai/orthodox-presenter/tree/dev/docs/prayers) - The directory that contains items that are prayers (e.g. Prayer of Reconciliation, Anaphora, Thanksgiving Prayer) as well as prayer of the Agpeya (Book of Hours), litanies, and certain deacon responses.
 
-So for example, if you are writing the doxology or praxis response for St. Athanasius it should be 
-`doxology_stathansius.json` or `praxis_stathanasius.json`.
+As you will find, there are subdirectories within the two listed above that house the relevant content. 
 
-If you are writing the prayer of the absolution to the Son it should look something like `prayer_absolution_son.json`
-If you would like further examples of how documents are named, please see the documents directory [here](https://github.com/dbishai/orthodox-presenter/tree/master/docs)
+**JSON Conventions**
+There are a few conventions that we have put in place:
+* The title of the document should be descriptive as possible without exceeding 20 characters.
+
+Example
+`litany_clergy.json`
+
+* The naming scheme should go from narrow to broad.
+
+Example
+`anaphora_stbasil.json`
 
 
 ### Content Format
