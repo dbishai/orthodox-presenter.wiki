@@ -14,18 +14,6 @@ Here is a list of some of the directories where documents are placed:
 
 As you will find, there are subdirectories within the two listed above that house the relevant content. 
 
-**JSON Conventions**
-There are a few conventions that we have put in place:
-* The title of the document should be descriptive as possible without exceeding 20 characters.
-
-Example
-`litany_clergy.json`
-
-* The naming scheme should go from narrow to broad.
-
-Example
-`anaphora_stbasil.json`
-
 # How to contribute
 ## Reporting bugs
 This section entails information on how you can submit a bug report for Orthodox Presenter. Following the guidelines below will ensure that the bug is well understood and reproducible.  
@@ -49,21 +37,30 @@ This section entails information on how you can submit a feature request for Ort
 * **Be descriptive with the feature request.** For example, if the request is in regards to a specific user feature, mention which user it would be for, e.g. inaudible priest items collapse by default.  Don't just mention the user and say the feature but describe how the feature or suggestion would be used. 
 * **Explain why this enhancement, suggestion, or feature would be beneficial.**
 
+## Writing content
+This section entails information on how you can submit a pull request to add content to Orthodox Presenter. Following the guidelines below will ensure that the pull requested is approved and added in a timely manner.
+
+**Submitting a pull request**
+
+**Content Format**
+* All documents must be written in JSON.
+* Abide by the [Document Schema](https://github.com/dbishai/orthodox-presenter/wiki/Document-Schema)
+* Be written in Unicode and use [FreeSerifAthansius](https://github.com/dbishai/orthodox-presenter/blob/dev/fonts/FreeSerifAthanasius.ttf) as the Coptic Unicode font.
+
+**JSON Conventions**
+
+There are a few conventions that we have put in place:
+* The title of the document should be descriptive as possible without exceeding 20 characters.
+
+Example
+`litany_clergy.json`
+
+* The naming scheme should go from narrow to broad.
+
+Example
+`anaphora_stbasil.json`
 
 
-### Content Format
-Orthodox Presenter strives to keep all documents uniform. Therefore we have put in place some specific guidelines regarding how the content should be written.
-
-**The Coptic Font**
-
-
-**The title**
-
-All documents need to have a title. The title within the json file is the one that gets displayed in Orthodox Presenter. (It is different than the title of the json file itself).
-
-**User roles**
-
-This is where content is added. First, the user is defined. Then the text for each language is written. Writing text on multiple lines will display it as such in Orthodox Presenter
 
 
 
