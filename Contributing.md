@@ -6,7 +6,7 @@ top of things and ensuring that things remain organized.
 ## What should I know before I get started?
 **Orthodox Presenter and JSON**
 
-Orthodox Presenter is intentionally very reusable. All of the content written is in JSON and each file is organized in a specific manner. To get a sense of how documents are organized, you can go to [docs](https://github.com/dbishai/orthodox-presenter/tree/dev/docs) and take a look at how the documents are arranged. 
+Orthodox Presenter is intentionally very modular and extensible. Documents are written in JSON and each file is organized in a specific manner. To get a sense of how documents are organized, you can go to [docs](https://github.com/dbishai/orthodox-presenter/tree/dev/docs) and take a look at how the documents are arranged. 
 
 Here is a list of some of the directories where documents are placed:
 * [/docs/hymns](https://github.com/dbishai/orthodox-presenter/tree/dev/docs/hymns) - The directory that contains items that are hymns (e.g. Hymn of Blessing, O King of Peace, Aspasmos) as well as doxologies.
