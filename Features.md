@@ -10,5 +10,5 @@ List of upcoming features
 | Selectable Content | Display verses for Saint in Doxology, Hymn of Intercession, etc... based on user selection | High | Future |
 | Readings | Add annual readings include Gospel & Psalm, Pauline, Catholic, and Acts | High | Planning |
 | Transition to ES6 | Migrate ES5 code to idiomatic ES6 | High | Future |
-| Table of Contents | Allow user to jump to entries in TOC | Medium | Planning |
+| Table of Contents | Allow user to jump to entries in TOC | Medium | Complete |
 | Convert Coptic ASCII to Unicode | Documents will have Coptic Unicode characters instead of ASCII | Medium |Complete |
