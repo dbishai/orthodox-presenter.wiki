@@ -36,9 +36,21 @@ Detailed instructions for this part can be found [here](https://help.github.com/
 Once you have verified that you synced the fork successfully begin writing content for Orthodox Presenter. 
 An easy way to do this is to add the Orthodox Presenter directory as a project directory in VS Code.
 
+## Install the packages
+`npm install`
+
+`npm install -g local-web-server`
+
+### Starting the build process
+`npm start`
+
+### Starting the local-web-server
+`ws`
+
 ## Testing Orthodox Presenter
-First, open Command Prompt (Windows) or Terminal (macOS & Linux) and `cd` into the Orthodox Presenter directory.
-From there, run the command `npm start`. Then open another instance of Command Prompt or Terminal and run `ws`
+1. Open Command Prompt (Windows) or Terminal (macOS & Linux) and `cd` into the Orthodox Presenter directory.
+2. Run `npm start`. 
+3. Open another instance of Command Prompt/Terminal and run `ws`
 
 ## Troubleshooting
 **Error**: `Watchify is not recognized as an internal or external command`
