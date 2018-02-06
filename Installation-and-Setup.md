@@ -59,7 +59,7 @@ An easy way to do this is to add the Orthodox Presenter directory as a project d
 Ensure the watchify package is installed `npm install -g watchify`
 
 
-**Error**: `Cannot locate 'rc-slider' from 'C:\Users\Home\Desktop\orthodox-presenter\js\components'
+**Error**: `Cannot locate 'rc-slider' from 'C:\Users\Home\Desktop\orthodox-presenter\js\components`
 
 **Solution**:
 Ensure the react-slider package is installed ` npm install --save rc-slider`
