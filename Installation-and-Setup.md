@@ -36,15 +36,6 @@ Detailed instructions for this part can be found [here](https://help.github.com/
 Once you have verified that you synced the fork successfully begin writing content for Orthodox Presenter. 
 An easy way to do this is to add the Orthodox Presenter directory as a project directory in VS Code.
 
-
-There are currently two folders that make up the content for Orthodox Presenter
-* Hymns
-* Prayers
-
-If you are writing Hymn content, create the new file within the `hymns` folder and then name the file with a descriptive title, ensuring that it ends in `.json`. Refer to [the guidlines](https://github.com/dbishai/orthodox-presenter/wiki/Guidelines) for additional information on formatting.
-
-You will notice that some folders may have sub-folders. Use them when appropriate. 
-
 ## Testing Orthodox Presenter
 First, open Command Prompt (Windows) or Terminal (macOS & Linux) and `cd` into the Orthodox Presenter directory.
 From there, run the command `npm start`. Then open another instance of Command Prompt or Terminal and run `ws`
