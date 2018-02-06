@@ -56,7 +56,13 @@ An easy way to do this is to add the Orthodox Presenter directory as a project d
 **Error**: `Watchify is not recognized as an internal or external command`
 
 **Solution**:
-Make sure the watchify package is installed `npm install -g watchify`
+Ensure the watchify package is installed `npm install -g watchify`
+
+
+**Error**: `Cannot locate 'rc-slider' from 'C:\Users\Home\Desktop\orthodox-presenter\js\components'
+
+**Solution**:
+Ensure the react-slider package is installed ` npm install --save rc-slider`
 
 
 
