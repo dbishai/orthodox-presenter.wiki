@@ -12,3 +12,5 @@ List of upcoming features
 | Transition to ES6 | Migrate ES5 code to idiomatic ES6 | High | Future |
 | Table of Contents | Allow user to jump to entries in TOC | Medium | Complete |
 | Convert Coptic ASCII to Unicode | Documents will have Coptic Unicode characters instead of ASCII | Medium |Complete |
+| Commentaries | Optional commentaries and explanations that can be controlled by a toggle switch   | Medium | Future |
+| Auto-Load | Auto-load content based on day of week and time | Medium | Planning |
