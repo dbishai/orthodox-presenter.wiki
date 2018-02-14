@@ -35,7 +35,7 @@
 | [~May their holy blessing~]()  | 🔻 | 
 | [~As it was~]()  | 🔻 |
 |**Distribution of the Holy Mysteries** |        |
-| [Psalm 150 - Annual (Standard)](https://tasbeha.org/hymn_library/view/228)  | 🔻 |
+| [~Psalm 150 - Annual (Standard)~](https://tasbeha.org/hymn_library/view/228)  | 🔻 |
 | [Ekesmarout - Blessed are You](https://tasbeha.org/hymn_library/view/343)  | 🔻 |
 | [The Bread of Life - Pi-oik](https://tasbeha.org/hymn_library/view/378)  | 🔻 |
 | [Our Father - Melody](https://tasbeha.org/hymn_library/view/2058)  | 🔹 |
