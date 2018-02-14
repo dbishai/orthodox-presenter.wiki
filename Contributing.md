@@ -46,6 +46,7 @@ This section entails information on how you can submit a pull request to add con
 * All documents must be written in JSON.
 * Abide by the [Document Schema](https://github.com/dbishai/orthodox-presenter/wiki/Document-Schema)
 * Be written in Unicode and use [FreeSerifAthansius](https://github.com/dbishai/orthodox-presenter/blob/dev/fonts/FreeSerifAthanasius.ttf) as the Coptic Unicode font.
+* Follow the Pull Request template, ensuring to fill it out with as many deatils as possible.
 
 **JSON Conventions**
 
