@@ -10,7 +10,7 @@ Orthodox Presenter is intentionally very modular and extensible. Documents are w
 
 Here is a list of some of the directories where documents are placed:
 * [/docs/hymns](https://github.com/dbishai/orthodox-presenter/tree/dev/docs/hymns) - The directory that contains items that are hymns (e.g. Hymn of Blessing, O King of Peace, Aspasmos) as well as doxologies.
-* [/docs/prayers](https://github.com/dbishai/orthodox-presenter/tree/dev/docs/prayers) - The directory that contains items that are prayers (e.g. Prayer of Reconciliation, Anaphora, Thanksgiving Prayer) as well as prayers of the Agpeya (Book of Hours), litanies, and certain deacon responses.
+* [/docs/prayers](https://github.com/dbishai/orthodox-presenter/tree/dev/docs/prayers) - The directory that contains items that are prayers (e.g. Prayer of Reconciliation, Anaphora, Thanksgiving Prayer) as well as certain deacon responses.
 
 As you will find, there are subdirectories within the two listed above that house the relevant content. 
 
