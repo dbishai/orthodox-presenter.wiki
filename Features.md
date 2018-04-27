@@ -13,5 +13,5 @@ List of upcoming features
 | Table of Contents | Allow user to jump to entries in TOC | Medium | Complete |
 | Convert Coptic ASCII to Unicode | Documents will have Coptic Unicode characters instead of ASCII | Medium |Complete |
 | Commentaries | Optional commentaries and explanations that can be controlled by a toggle switch   | Medium | Future |
-| Auto-Load | Auto-load content based on day of week and time | Medium | Planning |
+| Auto-Load | Auto-load content based on day of week and time | Medium | In Progress |
 | Unit Tests | Write regression tests to ensure updates don't break anything | High | Planning |
