@@ -36,8 +36,8 @@
 | [~As it was~]()  | 🔻 |
 |**Distribution of the Holy Mysteries** |        |
 | [~Psalm 150 - Annual (Standard)~](https://tasbeha.org/hymn_library/view/228)  | 🔻 |
-| [Ekesmarout - Blessed are You](https://tasbeha.org/hymn_library/view/343)  | 🔻 |
-| [The Bread of Life - Pi-oik](https://tasbeha.org/hymn_library/view/378)  | 🔻 |
+| [~Ekesmarout - Blessed are You~](https://tasbeha.org/hymn_library/view/343)  | 🔻 |
+| [~The Bread of Life - Pi-oik~](https://tasbeha.org/hymn_library/view/378)  | 🔻 |
 | [Our Father - Melody](https://tasbeha.org/hymn_library/view/2058)  | 🔹 |
 | [Listen o Christ's congregation - Melody](https://tasbeha.org/hymn_library/view/2057)  | 🔹 |
 | [Night of the Last Supper - Melody](https://tasbeha.org/hymn_library/view/411)  | 🔹 |
@@ -87,14 +87,37 @@
 | A Prayer of Thanksgiving |    🔹   |
 | A Prayer of the Laying-on of the hands |    🔹   |
 ***
+
+# PSALMODY - 🅰️
+|Content |   |  
+|----------|:-------------:|
+|**VESPER PRAISES** |        |
+| *Adam and Watos Psalies  | 🔻 | 
+| *Adam and Watos Theotokias  | 🔻 | 
+|~**MORNING PRAISES**~ |     🅰️   |
+|**MIDNIGHT PRAISES** |     🔻   |
+| Introduction to the Midnight Praises  | 🔻 | 
+| First Canticle  | 🔻 | 
+| Psali Adam for the First Canticle  | 🔻 | 
+| Second Cantcile | 🔻 | 
+| Psali Adam for the Second Canticle  | 🔻 | 
+| Third Canticle  | 🔻 | 
+| Greek Psali Watos for the Three Saintly Children  | 🔻 | 
+| Psali Watos for the Three Saintlt Children  | 🔻 | 
+| Commemoration of the Saints  | 🔻 | 
+| Fourth Canticle  | 🔻 | 
+*Denotes all Annual (Standard) Adam and Watos Psalies/Theotomias
+
+***
+
 # BOOK OF HOURS - 🅰️
 |Content |   |  
 |----------|:-------------:|
-| ~12TH~ | 🔻 | 
+| 12TH | 🔻 | 
 | ~VEIL~  | 🔻 | 
 | MIDNIGHT  | 🔻 |
 |~SELECTED PRAYERS (CONFESSION)~ |   🔻    |   
-|SELECTED PRAYERS (COMMUNION) |   🔻    |  
+|~SELECTED PRAYERS (COMMUNION)~ |   🔻    |  
 |~SELECTED PRAYERS (GUIDANCE)~ |    🔻   |  
 |SELECTED PRAYERS (ABSOLUTION OF THE PRIESTS) |    🔻   | 
 ***
