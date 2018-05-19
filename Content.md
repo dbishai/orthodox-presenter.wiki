@@ -113,7 +113,7 @@
 # BOOK OF HOURS - 🅰️
 |Content |   |  
 |----------|:-------------:|
-| 12TH | 🔻 | 
+| ~12TH~ | 🔻 | 
 | ~VEIL~  | 🔻 | 
 | MIDNIGHT  | 🔻 |
 |~SELECTED PRAYERS (CONFESSION)~ |   🔻    |   
